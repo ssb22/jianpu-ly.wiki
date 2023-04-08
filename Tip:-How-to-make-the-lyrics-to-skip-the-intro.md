@@ -7,4 +7,6 @@ To make the lyrics skipping the intro, and show up under the verse instead, use 
 L: \repeat unfold 7 { \skip 1 } And here are the words.
 ```
 
+------
+
 [Credit](https://github.com/ssb22/jianpu-ly/issues/21)
